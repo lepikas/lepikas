@@ -1,16 +1,26 @@
-## Hi there 👋
+## 👋 Привет, я Станислав (@lepikas)
 
-<!--
-**lepikas/lepikas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Инженер технической поддержки | Начинающий сетевой инженер**
 
-Here are some ideas to get you started:
+### 👨‍💻 Текущая позиция
+- Работаю в техподдержке B2B (Ростелеком), обслуживаю корпоративных клиентов
+- Опыт работы с VIP, Platinum, режимными объектами
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 Сетевые знания и навыки
+- **Протоколы и технологии:** TCP/IP, DNS, DHCP, HTTP/HTTPS.
+- **Маршрутизация и коммутация:** VLAN, STP, статическая маршрутизация. OSPF и BGP (изучаю)
+- **Диагностика:** Wireshark, tcpdump, анализ HAR-файлов, чтение почтовых заголовков
+- **ОС:** Windows Server, Linux (базовое администрирование)
+- **Скрипты:** Python для автоматизации рутины
+
+### 🎯 Цель
+Сдать **CCNA** и получить позицию **сетевого инженера** (NOC, ЦОД, провайдер, корпоративный сектор).
+
+### 📁 Что здесь будет
+- 🔹 Лабораторные работы по CCNA (Packet Tracer)
+- 🔹 Конспекты: подсети, VLAN, OSPF, STP
+- 🔹 Скрипты для диагностики сети
+
+### 📫 Контакты
+- Telegram: @Stanislovsky
+- Почта: Lepikasik@gmail.com
